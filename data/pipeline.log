@@ -1,0 +1,3 @@
+2026-06-25 20:43:39,812 - WARNING - Asset token 'TSLA' missing from data matrix index.
+2026-06-25 20:47:53,788 - WARNING - Asset token 'TSLA' missing from data matrix index.
+2026-06-25 20:47:53,788 - CRITICAL - Asset 'FLAT_ASSET' has 0.0 volatility. Division-by-zero blocked.
